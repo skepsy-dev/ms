@@ -44,7 +44,47 @@
      /* margin-left: 1%; */
  }
 
+ .aboutBio {
+     display: flex;
+     flex: 1;
+     flex-direction: column;
+     min-width: 0;
+     gap: 12px;
+ }
+
+ .catalogueLink {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     align-self: center;
+     margin-top: auto;
+     width: 317px;
+     max-width: 100%;
+     min-height: 44px;
+     padding: 9px 12px;
+     border: 1px solid #222;
+     background-color: transparent;
+     color: #000;
+     font-family: "titleFont", sans-serif;
+     font-size: 16px;
+     font-weight: normal;
+     line-height: 1.25;
+     text-align: center;
+     text-decoration: none;
+     overflow-wrap: anywhere;
+ }
+
+ .catalogueLink:hover {
+     background-color: rgb(246, 246, 246);
+ }
+
+ .catalogueLink:focus-visible {
+     outline: 2px solid #222;
+     outline-offset: 2px;
+ }
+
  .aboutImg {
+     align-self: flex-end;
      max-width: 200px;
      /* max-height: 300px; */
      /* height: 100%; */
